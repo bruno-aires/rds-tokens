@@ -1,0 +1,58 @@
+{
+  "sizing": {
+    "breakpoint": {
+      "minWidth": {
+        "$type": "sizing",
+        "$value": "0px"
+      }
+    },
+    "heroBanner": {
+      "height": {
+        "$type": "sizing",
+        "$value": "{dimension.10000}"
+      }
+    }
+  },
+  "spacing": {
+    "section": {
+      "paddingHorizontal": {
+        "$type": "spacing",
+        "$value": "{dimension.300}"
+      },
+      "paddingVertical": {
+        "$type": "spacing",
+        "$value": "{dimension.400}"
+      },
+      "gap": {
+        "$type": "spacing",
+        "$value": "{dimension.300}"
+      },
+      "elements": {
+        "gap": {
+          "$type": "spacing",
+          "$value": "{dimension.100}"
+        }
+      }
+    },
+    "heroBanner": {
+      "paddingBottom": {
+        "$type": "spacing",
+        "$value": "{dimension.600}"
+      }
+    },
+    "navbar": {
+      "paddingTop": {
+        "$type": "spacing",
+        "$value": "{dimension.300}"
+      }
+    }
+  },
+  "font": {
+    "fontSize": {
+      "base": {
+        "$type": "fontSizes",
+        "$value": "16px"
+      }
+    }
+  }
+}

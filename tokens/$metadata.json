@@ -1,0 +1,16 @@
+{
+  "tokenSetOrder": [
+    "tier/core",
+    "tier/semantic",
+    "tier/component/compSet",
+    "theme/roshn",
+    "theme/roshnTech",
+    "mode/light",
+    "mode/dark",
+    "device/desktop",
+    "device/tablet",
+    "device/mobile",
+    "language/english",
+    "language/arabic"
+  ]
+}

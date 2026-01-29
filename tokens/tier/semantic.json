@@ -1,0 +1,3043 @@
+{
+  "color": {
+    "functional": {
+      "success": {
+        "main": {
+          "$type": "color",
+          "$value": "{color.base.kellyGreen}"
+        },
+        "solid": {
+          "25": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.25}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "50": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.50}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "100": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.100}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "150": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.150}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "200": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.200}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "300": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.300}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "400": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.400}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "500": {
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "600": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.600}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "700": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.700}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "800": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.800}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "850": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.850}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "900": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.900}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "950": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.950}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          }
+        },
+        "translucent": {
+          "5": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.5}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "10": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.10}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "15": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.15}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "20": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.20}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "25": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.25}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "50": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.50}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "75": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.75}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "80": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.80}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "85": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.85}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "90": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.90}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          },
+          "95": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.95}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.success.main}"
+          }
+        }
+      },
+      "warning": {
+        "main": {
+          "$type": "color",
+          "$value": "{color.base.amberGold}"
+        },
+        "solid": {
+          "25": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.25}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "50": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.50}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "100": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.100}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "150": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.150}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "200": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.200}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "300": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.300}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "400": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.400}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "500": {
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "600": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.600}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "700": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.700}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "800": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.800}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "850": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.850}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "900": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.900}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "950": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.950}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          }
+        },
+        "translucent": {
+          "5": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.5}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "10": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.10}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "15": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.15}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "20": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.20}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "25": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.25}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "50": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.50}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "75": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.75}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "80": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.80}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "85": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.85}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "90": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.90}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          },
+          "95": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.95}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.warning.main}"
+          }
+        }
+      },
+      "danger": {
+        "main": {
+          "$type": "color",
+          "$value": "{color.base.persianRed}"
+        },
+        "solid": {
+          "25": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.25}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "50": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.50}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "100": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.100}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "150": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.150}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "200": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.200}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "300": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.300}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "400": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.400}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "500": {
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "600": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.600}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "700": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.700}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "800": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.800}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "850": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.850}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "900": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.900}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "950": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.950}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          }
+        },
+        "translucent": {
+          "5": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.5}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "10": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.10}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "15": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.15}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "20": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.20}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "25": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.25}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "50": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.50}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "75": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.75}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "80": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.80}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "85": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.85}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "90": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.90}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          },
+          "95": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.95}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.danger.main}"
+          }
+        }
+      },
+      "info": {
+        "main": {
+          "$type": "color",
+          "$value": "{color.base.azureBlue}"
+        },
+        "solid": {
+          "25": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.25}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "50": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.50}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "100": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.100}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "150": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.150}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "200": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.200}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "300": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.300}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "400": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.400}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "500": {
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "600": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.600}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "700": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.700}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "800": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.800}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "850": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.850}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "900": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.900}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "950": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.950}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          }
+        },
+        "translucent": {
+          "5": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.5}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "10": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.10}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "15": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.15}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "20": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.20}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "25": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.25}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "50": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.50}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "75": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.75}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "80": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.80}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "85": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.85}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "90": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.90}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          },
+          "95": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.95}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.info.main}"
+          }
+        }
+      },
+      "neutral": {
+        "main": {
+          "$type": "color",
+          "$value": "{color.base.grey}"
+        },
+        "solid": {
+          "25": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.25}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "50": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.50}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "100": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.100}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "150": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.150}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "200": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.200}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "300": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.300}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "400": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "lighten",
+                  "value": "{color.modifier.400}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "500": {
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "600": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.600}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "700": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.700}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "800": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.800}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "850": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.850}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "900": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.900}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "950": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "darken",
+                  "value": "{color.modifier.950}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          }
+        },
+        "translucent": {
+          "5": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.5}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "10": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.10}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "15": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.15}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "20": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.20}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "25": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.25}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "50": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.50}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "75": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.75}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "80": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.80}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "85": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.85}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "90": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.90}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          },
+          "95": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.95}",
+                  "space": "srgb"
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{color.functional.neutral.main}"
+          }
+        }
+      }
+    }
+  },
+  "icon": {
+    "sizing": {
+      "2xs": {
+        "$type": "sizing",
+        "$value": "{dimension.125}"
+      },
+      "xs": {
+        "$type": "sizing",
+        "$value": "{dimension.150}"
+      },
+      "sm": {
+        "$type": "sizing",
+        "$value": "{dimension.200}"
+      },
+      "md": {
+        "$type": "sizing",
+        "$value": "{dimension.250}"
+      },
+      "lg": {
+        "$type": "sizing",
+        "$value": "{dimension.300}"
+      },
+      "xl": {
+        "$type": "sizing",
+        "$value": "{dimension.400}"
+      },
+      "2xl": {
+        "$type": "sizing",
+        "$value": "{dimension.500}"
+      },
+      "3xl": {
+        "$type": "sizing",
+        "$value": "{dimension.600}"
+      },
+      "4xl": {
+        "$type": "sizing",
+        "$value": "{dimension.700}"
+      },
+      "5xl": {
+        "$type": "sizing",
+        "$value": "{dimension.800}"
+      },
+      "6xl": {
+        "$type": "sizing",
+        "$value": "{dimension.1000}"
+      },
+      "7xl": {
+        "$type": "sizing",
+        "$value": "{dimension.1200}"
+      },
+      "8xl": {
+        "$type": "sizing",
+        "$value": "{dimension.1600}"
+      },
+      "9xl": {
+        "$type": "sizing",
+        "$value": "{dimension.2000}"
+      }
+    }
+  },
+  "typography": {
+    "display": {
+      "d0": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.display}",
+          "fontWeight": "{font.fontWeight.regular}",
+          "fontSize": "{font.fontSize.1800}",
+          "lineHeight": "{font.lineHeight.1900}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "d1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.display}",
+          "fontWeight": "{font.fontWeight.light}",
+          "fontSize": "{font.fontSize.1200}",
+          "lineHeight": "{font.lineHeight.1400}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "d2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.display}",
+          "fontWeight": "{font.fontWeight.light}",
+          "fontSize": "{font.fontSize.700}",
+          "lineHeight": "{font.lineHeight.800}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "d3": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.display}",
+          "fontWeight": "{font.fontWeight.light}",
+          "fontSize": "{font.fontSize.600}",
+          "lineHeight": "{font.lineHeight.700}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "d4": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.display}",
+          "fontWeight": "{font.fontWeight.light}",
+          "fontSize": "{font.fontSize.500}",
+          "lineHeight": "{font.lineHeight.600}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "d5": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.display}",
+          "fontWeight": "{font.fontWeight.light}",
+          "fontSize": "{font.fontSize.400}",
+          "lineHeight": "{font.lineHeight.500}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "d6": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.display}",
+          "fontWeight": "{font.fontWeight.light}",
+          "fontSize": "{font.fontSize.350}",
+          "lineHeight": "{font.lineHeight.450}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      }
+    },
+    "heading": {
+      "h1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.heading}",
+          "fontWeight": "{font.fontWeight.light}",
+          "fontSize": "{font.fontSize.300}",
+          "lineHeight": "{font.lineHeight.350}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "h2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.heading}",
+          "fontWeight": "{font.fontWeight.light}",
+          "fontSize": "{font.fontSize.250}",
+          "lineHeight": "{font.lineHeight.300}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "h3": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.heading}",
+          "fontWeight": "{font.fontWeight.regular}",
+          "fontSize": "{font.fontSize.200}",
+          "lineHeight": "{font.lineHeight.250}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "h4": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.heading}",
+          "fontWeight": "{font.fontWeight.regular}",
+          "fontSize": "{font.fontSize.150}",
+          "lineHeight": "{font.lineHeight.200}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "h5": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.heading}",
+          "fontWeight": "{font.fontWeight.regular}",
+          "fontSize": "{font.fontSize.112}",
+          "lineHeight": "{font.lineHeight.175}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "h6": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.heading}",
+          "fontWeight": "{font.fontWeight.regular}",
+          "fontSize": "{font.fontSize.100}",
+          "lineHeight": "{font.lineHeight.125}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "emphasis": {
+        "h1": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.heading}",
+            "fontWeight": "{font.fontWeight.medium}",
+            "fontSize": "{font.fontSize.300}",
+            "lineHeight": "{font.lineHeight.350}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.none}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "h2": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.heading}",
+            "fontWeight": "{font.fontWeight.medium}",
+            "fontSize": "{font.fontSize.250}",
+            "lineHeight": "{font.lineHeight.300}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.none}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "h3": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.heading}",
+            "fontWeight": "{font.fontWeight.medium}",
+            "fontSize": "{font.fontSize.200}",
+            "lineHeight": "{font.lineHeight.250}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.none}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "h4": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.heading}",
+            "fontWeight": "{font.fontWeight.medium}",
+            "fontSize": "{font.fontSize.150}",
+            "lineHeight": "{font.lineHeight.200}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.none}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "h5": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.heading}",
+            "fontWeight": "{font.fontWeight.medium}",
+            "fontSize": "{font.fontSize.112}",
+            "lineHeight": "{font.lineHeight.175}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.none}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "h6": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.heading}",
+            "fontWeight": "{font.fontWeight.medium}",
+            "fontSize": "{font.fontSize.100}",
+            "lineHeight": "{font.lineHeight.125}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.none}",
+            "textCase": "{font.textCase.none}"
+          }
+        }
+      }
+    },
+    "body": {
+      "lg": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.body}",
+          "fontWeight": "{font.fontWeight.regular}",
+          "fontSize": "{font.fontSize.112}",
+          "lineHeight": "{font.lineHeight.200}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "md": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.body}",
+          "fontWeight": "{font.fontWeight.regular}",
+          "fontSize": "{font.fontSize.100}",
+          "lineHeight": "{font.lineHeight.175}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "sm": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.body}",
+          "fontWeight": "{font.fontWeight.regular}",
+          "fontSize": "{font.fontSize.87}",
+          "lineHeight": "{font.lineHeight.150}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "emphasis": {
+        "lg": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.body}",
+            "fontWeight": "{font.fontWeight.medium}",
+            "fontSize": "{font.fontSize.112}",
+            "lineHeight": "{font.lineHeight.200}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.none}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "md": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.body}",
+            "fontWeight": "{font.fontWeight.medium}",
+            "fontSize": "{font.fontSize.100}",
+            "lineHeight": "{font.lineHeight.175}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.none}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "sm": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.body}",
+            "fontWeight": "{font.fontWeight.medium}",
+            "fontSize": "{font.fontSize.87}",
+            "lineHeight": "{font.lineHeight.150}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.none}",
+            "textCase": "{font.textCase.none}"
+          }
+        }
+      },
+      "inlineLink": {
+        "lg": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.body}",
+            "fontWeight": "{font.fontWeight.regular}",
+            "fontSize": "{font.fontSize.112}",
+            "lineHeight": "{font.lineHeight.200}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.underline}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "md": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.body}",
+            "fontWeight": "{font.fontWeight.regular}",
+            "fontSize": "{font.fontSize.100}",
+            "lineHeight": "{font.lineHeight.175}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.underline}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "sm": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.body}",
+            "fontWeight": "{font.fontWeight.regular}",
+            "fontSize": "{font.fontSize.87}",
+            "lineHeight": "{font.lineHeight.150}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.underline}",
+            "textCase": "{font.textCase.none}"
+          }
+        }
+      }
+    },
+    "label": {
+      "xl": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.label}",
+          "fontWeight": "{font.fontWeight.regular}",
+          "fontSize": "{font.fontSize.112}",
+          "lineHeight": "{font.lineHeight.150}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "lg": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.label}",
+          "fontWeight": "{font.fontWeight.regular}",
+          "fontSize": "{font.fontSize.100}",
+          "lineHeight": "{font.lineHeight.125}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "md": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.label}",
+          "fontWeight": "{font.fontWeight.regular}",
+          "fontSize": "{font.fontSize.87}",
+          "lineHeight": "{font.lineHeight.100}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "sm": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.label}",
+          "fontWeight": "{font.fontWeight.regular}",
+          "fontSize": "{font.fontSize.75}",
+          "lineHeight": "{font.lineHeight.100}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "xs": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.label}",
+          "fontWeight": "{font.fontWeight.regular}",
+          "fontSize": "{font.fontSize.62}",
+          "lineHeight": "{font.lineHeight.75}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "xxs": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{brand.font.fontFamily.label}",
+          "fontWeight": "{font.fontWeight.regular}",
+          "fontSize": "{font.fontSize.50}",
+          "lineHeight": "{font.lineHeight.75}",
+          "letterSpacing": "{font.letterSpacing.normal}",
+          "textDecoration": "{font.textDecoration.none}",
+          "textCase": "{font.textCase.none}"
+        }
+      },
+      "emphasis": {
+        "xl": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.label}",
+            "fontWeight": "{font.fontWeight.medium}",
+            "fontSize": "{font.fontSize.112}",
+            "lineHeight": "{font.lineHeight.150}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.none}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "lg": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.label}",
+            "fontWeight": "{font.fontWeight.medium}",
+            "fontSize": "{font.fontSize.100}",
+            "lineHeight": "{font.lineHeight.125}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.none}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "md": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.label}",
+            "fontWeight": "{font.fontWeight.medium}",
+            "fontSize": "{font.fontSize.87}",
+            "lineHeight": "{font.lineHeight.100}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.none}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "sm": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.label}",
+            "fontWeight": "{font.fontWeight.medium}",
+            "fontSize": "{font.fontSize.75}",
+            "lineHeight": "{font.lineHeight.100}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.none}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "xs": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.label}",
+            "fontWeight": "{font.fontWeight.medium}",
+            "fontSize": "{font.fontSize.62}",
+            "lineHeight": "{font.lineHeight.75}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.none}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "xxs": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.label}",
+            "fontWeight": "{font.fontWeight.medium}",
+            "fontSize": "{font.fontSize.50}",
+            "lineHeight": "{font.lineHeight.75}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.none}",
+            "textCase": "{font.textCase.none}"
+          }
+        }
+      },
+      "link": {
+        "xl": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.label}",
+            "fontWeight": "{font.fontWeight.regular}",
+            "fontSize": "{font.fontSize.112}",
+            "lineHeight": "{font.lineHeight.150}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.underline}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "lg": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.label}",
+            "fontWeight": "{font.fontWeight.regular}",
+            "fontSize": "{font.fontSize.100}",
+            "lineHeight": "{font.lineHeight.125}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.underline}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "md": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.label}",
+            "fontWeight": "{font.fontWeight.regular}",
+            "fontSize": "{font.fontSize.87}",
+            "lineHeight": "{font.lineHeight.100}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.underline}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "sm": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.label}",
+            "fontWeight": "{font.fontWeight.regular}",
+            "fontSize": "{font.fontSize.75}",
+            "lineHeight": "{font.lineHeight.100}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.underline}",
+            "textCase": "{font.textCase.none}"
+          }
+        },
+        "xs": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{brand.font.fontFamily.label}",
+            "fontWeight": "{font.fontWeight.regular}",
+            "fontSize": "{font.fontSize.62}",
+            "lineHeight": "{font.lineHeight.75}",
+            "letterSpacing": "{font.letterSpacing.normal}",
+            "textDecoration": "{font.textDecoration.underline}",
+            "textCase": "{font.textCase.none}"
+          }
+        }
+      }
+    }
+  },
+  "blur": {
+    "surface": {
+      "$type": "dimension",
+      "$value": "{dimension.50}",
+      "$description": "Very subtle blur level to use for micro surfaces like tooltips, tags, small badges where a hint of separation is needed without losing background context.\n"
+    },
+    "element": {
+      "$type": "dimension",
+      "$value": "{dimension.100}",
+      "$description": "Light blur to be used in small popovers, dropdown menus, hover cards, keeping UI readable but maintaining environmental awareness.\n"
+    },
+    "panel": {
+      "$type": "dimension",
+      "$value": "{dimension.200}",
+      "$description": "Medium blur to be used for side panels, drawers, or secondary nav. This aims for balance content clarity with contextual background."
+    },
+    "overlay": {
+      "$type": "dimension",
+      "$value": "{dimension.300}",
+      "$description": "Strong blur effect to be used for top navbars, bottom navbars (apps), and modal overlays where the user’s focus must shift primarily to the foreground.\n"
+    },
+    "backdrop": {
+      "$type": "dimension",
+      "$value": "{dimension.400}",
+      "$description": "Maximum blur level to be used for immersive backdrops, full-screen overlays, system-level navigation drawers where the background should almost vanish.\n"
+    }
+  },
+  "elevation": {
+    "neutral": {
+      "onTop": {
+        "100": {
+          "$type": "boxShadow",
+          "$value": [
+            {
+              "x": "{dimension.0}",
+              "y": "{dimension.neg25}",
+              "blur": "{dimension.25}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.black.translucent.15}",
+              "type": "dropShadow"
+            }
+          ]
+        },
+        "200": {
+          "$type": "boxShadow",
+          "$value": [
+            {
+              "x": "{dimension.0}",
+              "y": "{dimension.neg100}",
+              "blur": "{dimension.150}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.black.translucent.10}",
+              "type": "dropShadow"
+            }
+          ]
+        }
+      },
+      "onBottom": {
+        "100": {
+          "$type": "boxShadow",
+          "$value": [
+            {
+              "x": "{dimension.0}",
+              "y": "{dimension.25}",
+              "blur": "{dimension.25}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.black.translucent.15}",
+              "type": "dropShadow"
+            }
+          ],
+          "$description": "Tooltips, badges, subtle layers close to base content."
+        },
+        "200": {
+          "$type": "boxShadow",
+          "$value": [
+            {
+              "x": "{dimension.0}",
+              "y": "{dimension.100}",
+              "blur": "{dimension.150}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.black.translucent.10}",
+              "type": "dropShadow"
+            }
+          ],
+          "$description": "Small popovers, dropdowns, hover menus."
+        },
+        "300": {
+          "$type": "boxShadow",
+          "$value": [
+            {
+              "x": "{dimension.0}",
+              "y": "{dimension.200}",
+              "blur": "{dimension.300}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.black.translucent.10}",
+              "type": "dropShadow"
+            }
+          ],
+          "$description": "Side panels, secondary nav, inline cards."
+        },
+        "400": {
+          "$type": "boxShadow",
+          "$value": [
+            {
+              "x": "{dimension.0}",
+              "y": "{dimension.300}",
+              "blur": "{dimension.400}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.black.translucent.10}",
+              "type": "dropShadow"
+            }
+          ],
+          "$description": "Top navbars, bottom app navbars, modal overlays."
+        },
+        "500": {
+          "$type": "boxShadow",
+          "$value": [
+            {
+              "x": "{dimension.0}",
+              "y": "{dimension.400}",
+              "blur": "{dimension.500}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.black.translucent.10}",
+              "type": "dropShadow"
+            }
+          ],
+          "$description": "Full-screen overlays, system-level navigation drawers."
+        }
+      }
+    },
+    "brand": {
+      "primary": {
+        "onTop": {
+          "100": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{dimension.0}",
+                "y": "{dimension.neg25}",
+                "blur": "{dimension.25}",
+                "spread": "{dimension.0}",
+                "color": "{brand.color.primary.translucent.15}",
+                "type": "dropShadow"
+              }
+            ]
+          },
+          "200": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{dimension.0}",
+                "y": "{dimension.neg100}",
+                "blur": "{dimension.150}",
+                "spread": "{dimension.0}",
+                "color": "{brand.color.primary.translucent.10}",
+                "type": "dropShadow"
+              }
+            ]
+          }
+        },
+        "onBottom": {
+          "100": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{dimension.0}",
+                "y": "{dimension.25}",
+                "blur": "{dimension.25}",
+                "spread": "{dimension.0}",
+                "color": "{brand.color.primary.translucent.15}",
+                "type": "dropShadow"
+              }
+            ],
+            "$description": "Tooltips, badges, subtle layers close to base content."
+          },
+          "200": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{dimension.0}",
+                "y": "{dimension.100}",
+                "blur": "{dimension.150}",
+                "spread": "{dimension.0}",
+                "color": "{brand.color.primary.translucent.10}",
+                "type": "dropShadow"
+              }
+            ],
+            "$description": "Small popovers, dropdowns, hover menus."
+          },
+          "300": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{dimension.0}",
+                "y": "{dimension.200}",
+                "blur": "{dimension.300}",
+                "spread": "{dimension.0}",
+                "color": "{brand.color.primary.translucent.10}",
+                "type": "dropShadow"
+              }
+            ],
+            "$description": "Side panels, secondary nav, inline cards."
+          },
+          "400": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{dimension.0}",
+                "y": "{dimension.300}",
+                "blur": "{dimension.400}",
+                "spread": "{dimension.0}",
+                "color": "{brand.color.primary.translucent.10}",
+                "type": "dropShadow"
+              }
+            ],
+            "$description": "Top navbars, bottom app navbars, modal overlays."
+          },
+          "500": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{dimension.0}",
+                "y": "{dimension.400}",
+                "blur": "{dimension.500}",
+                "spread": "{dimension.0}",
+                "color": "{brand.color.primary.translucent.10}",
+                "type": "dropShadow"
+              }
+            ],
+            "$description": "Full-screen overlays, system-level navigation drawers."
+          }
+        }
+      },
+      "secondary": {
+        "onTop": {
+          "100": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{dimension.0}",
+                "y": "{dimension.neg25}",
+                "blur": "{dimension.25}",
+                "spread": "{dimension.0}",
+                "color": "{brand.color.secondary.translucent.15}",
+                "type": "dropShadow"
+              }
+            ]
+          },
+          "200": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{dimension.0}",
+                "y": "{dimension.neg100}",
+                "blur": "{dimension.150}",
+                "spread": "{dimension.0}",
+                "color": "{brand.color.secondary.translucent.10}",
+                "type": "dropShadow"
+              }
+            ]
+          }
+        },
+        "onBottom": {
+          "100": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{dimension.0}",
+                "y": "{dimension.25}",
+                "blur": "{dimension.25}",
+                "spread": "{dimension.0}",
+                "color": "{brand.color.secondary.translucent.15}",
+                "type": "dropShadow"
+              }
+            ],
+            "$description": "Tooltips, badges, subtle layers close to base content."
+          },
+          "200": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{dimension.0}",
+                "y": "{dimension.100}",
+                "blur": "{dimension.150}",
+                "spread": "{dimension.0}",
+                "color": "{brand.color.secondary.translucent.10}",
+                "type": "dropShadow"
+              }
+            ],
+            "$description": "Small popovers, dropdowns, hover menus."
+          },
+          "300": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{dimension.0}",
+                "y": "{dimension.200}",
+                "blur": "{dimension.300}",
+                "spread": "{dimension.0}",
+                "color": "{brand.color.secondary.translucent.10}",
+                "type": "dropShadow"
+              }
+            ],
+            "$description": "Side panels, secondary nav, inline cards."
+          },
+          "400": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{dimension.0}",
+                "y": "{dimension.300}",
+                "blur": "{dimension.400}",
+                "spread": "{dimension.0}",
+                "color": "{brand.color.secondary.translucent.10}",
+                "type": "dropShadow"
+              }
+            ],
+            "$description": "Top navbars, bottom app navbars, modal overlays."
+          },
+          "500": {
+            "$type": "boxShadow",
+            "$value": [
+              {
+                "x": "{dimension.0}",
+                "y": "{dimension.400}",
+                "blur": "{dimension.500}",
+                "spread": "{dimension.0}",
+                "color": "{brand.color.secondary.translucent.10}",
+                "type": "boxSdropShadowhadow"
+              }
+            ],
+            "$description": "Full-screen overlays, system-level navigation drawers."
+          }
+        }
+      }
+    }
+  },
+  "glass": {
+    "neutral": {
+      "l1": {
+        "$type": "boxShadow",
+        "$value": [
+          {
+            "x": "0.25px",
+            "y": "0.5px",
+            "blur": "{dimension.0}",
+            "spread": "{dimension.0}",
+            "color": "{color.base.white.translucent.75}",
+            "type": "innerShadow"
+          },
+          {
+            "x": "-0.25px",
+            "y": "-0.5px",
+            "blur": "{dimension.0}",
+            "spread": "{dimension.0}",
+            "color": "{color.base.white.translucent.50}",
+            "type": "innerShadow"
+          },
+          {
+            "x": "{dimension.0}",
+            "y": "{dimension.25}",
+            "blur": "{dimension.25}",
+            "spread": "{dimension.0}",
+            "color": "{color.base.black.translucent.15}",
+            "type": "dropShadow"
+          },
+          {
+            "x": "{dimension.0}",
+            "y": "-0.25px",
+            "blur": "{dimension.100}",
+            "spread": "{dimension.0}",
+            "color": "{color.base.black.translucent.5}",
+            "type": "dropShadow"
+          }
+        ]
+      },
+      "l2": {
+        "$type": "boxShadow",
+        "$value": [
+          {
+            "x": "0.25px",
+            "y": "0.5px",
+            "blur": "{dimension.0}",
+            "spread": "{dimension.0}",
+            "color": "{color.base.white.translucent.75}",
+            "type": "innerShadow"
+          },
+          {
+            "x": "-0.25px",
+            "y": "-0.5px",
+            "blur": "{dimension.0}",
+            "spread": "{dimension.0}",
+            "color": "{color.base.white.translucent.50}",
+            "type": "innerShadow"
+          },
+          {
+            "x": "{dimension.0}",
+            "y": "{dimension.100}",
+            "blur": "{dimension.150}",
+            "spread": "{dimension.0}",
+            "color": "{color.base.black.translucent.10}",
+            "type": "dropShadow"
+          },
+          {
+            "x": "{dimension.0}",
+            "y": "-0.25px",
+            "blur": "{dimension.150}",
+            "spread": "{dimension.0}",
+            "color": "{color.base.black.translucent.5}",
+            "type": "dropShadow"
+          }
+        ]
+      },
+      "l3": {
+        "$type": "boxShadow",
+        "$value": [
+          {
+            "x": "0.25px",
+            "y": "0.5px",
+            "blur": "{dimension.0}",
+            "spread": "{dimension.0}",
+            "color": "{color.base.white.translucent.75}",
+            "type": "innerShadow"
+          },
+          {
+            "x": "-0.25px",
+            "y": "-0.5px",
+            "blur": "{dimension.0}",
+            "spread": "{dimension.0}",
+            "color": "{color.base.white.translucent.50}",
+            "type": "innerShadow"
+          },
+          {
+            "x": "{dimension.0}",
+            "y": "{dimension.200}",
+            "blur": "{dimension.300}",
+            "spread": "{dimension.0}",
+            "color": "{color.base.black.translucent.10}",
+            "type": "dropShadow"
+          },
+          {
+            "x": "{dimension.0}",
+            "y": "-0.25px",
+            "blur": "{dimension.200}",
+            "spread": "{dimension.0}",
+            "color": "{color.base.black.translucent.5}",
+            "type": "dropShadow"
+          }
+        ]
+      }
+    },
+    "brand": {
+      "primary": {
+        "l1": {
+          "$type": "boxShadow",
+          "$value": [
+            {
+              "x": "0.25px",
+              "y": "0.5px",
+              "blur": "{dimension.0}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.white.translucent.75}",
+              "type": "innerShadow"
+            },
+            {
+              "x": "-0.25px",
+              "y": "-0.5px",
+              "blur": "{dimension.0}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.white.translucent.50}",
+              "type": "innerShadow"
+            },
+            {
+              "x": "{dimension.0}",
+              "y": "{dimension.25}",
+              "blur": "{dimension.25}",
+              "spread": "{dimension.0}",
+              "color": "{brand.color.primary.translucent.15}",
+              "type": "dropShadow"
+            },
+            {
+              "x": "{dimension.0}",
+              "y": "-0.25px",
+              "blur": "{dimension.100}",
+              "spread": "{dimension.0}",
+              "color": "{brand.color.primary.translucent.5}",
+              "type": "dropShadow"
+            }
+          ]
+        },
+        "l2": {
+          "$type": "boxShadow",
+          "$value": [
+            {
+              "x": "0.25px",
+              "y": "0.5px",
+              "blur": "{dimension.0}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.white.translucent.75}",
+              "type": "innerShadow"
+            },
+            {
+              "x": "-0.25px",
+              "y": "-0.5px",
+              "blur": "{dimension.0}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.white.translucent.50}",
+              "type": "innerShadow"
+            },
+            {
+              "x": "{dimension.0}",
+              "y": "{dimension.100}",
+              "blur": "{dimension.150}",
+              "spread": "{dimension.0}",
+              "color": "{brand.color.primary.translucent.10}",
+              "type": "dropShadow"
+            },
+            {
+              "x": "{dimension.0}",
+              "y": "-0.25px",
+              "blur": "{dimension.150}",
+              "spread": "{dimension.0}",
+              "color": "{brand.color.primary.translucent.5}",
+              "type": "dropShadow"
+            }
+          ]
+        },
+        "l3": {
+          "$type": "boxShadow",
+          "$value": [
+            {
+              "x": "0.25px",
+              "y": "0.5px",
+              "blur": "{dimension.0}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.white.translucent.75}",
+              "type": "innerShadow"
+            },
+            {
+              "x": "-0.25px",
+              "y": "-0.5px",
+              "blur": "{dimension.0}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.black.translucent.50}",
+              "type": "innerShadow"
+            },
+            {
+              "x": "{dimension.0}",
+              "y": "{dimension.200}",
+              "blur": "{dimension.300}",
+              "spread": "{dimension.0}",
+              "color": "{brand.color.primary.translucent.10}",
+              "type": "dropShadow"
+            },
+            {
+              "x": "{dimension.0}",
+              "y": "-0.25px",
+              "blur": "{dimension.200}",
+              "spread": "{dimension.0}",
+              "color": "{brand.color.primary.translucent.5}",
+              "type": "dropShadow"
+            }
+          ]
+        }
+      },
+      "secondary": {
+        "l1": {
+          "$type": "boxShadow",
+          "$value": [
+            {
+              "x": "0.25px",
+              "y": "0.5px",
+              "blur": "{dimension.0}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.white.translucent.75}",
+              "type": "innerShadow"
+            },
+            {
+              "x": "-0.25px",
+              "y": "-0.5px",
+              "blur": "{dimension.0}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.white.translucent.50}",
+              "type": "innerShadow"
+            },
+            {
+              "x": "{dimension.0}",
+              "y": "{dimension.25}",
+              "blur": "{dimension.25}",
+              "spread": "{dimension.0}",
+              "color": "{brand.color.secondary.translucent.15}",
+              "type": "dropShadow"
+            },
+            {
+              "x": "{dimension.0}",
+              "y": "-0.25px",
+              "blur": "{dimension.100}",
+              "spread": "{dimension.0}",
+              "color": "{brand.color.secondary.translucent.5}",
+              "type": "dropShadow"
+            }
+          ]
+        },
+        "l2": {
+          "$type": "boxShadow",
+          "$value": [
+            {
+              "x": "0.25px",
+              "y": "0.5px",
+              "blur": "{dimension.0}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.white.translucent.75}",
+              "type": "innerShadow"
+            },
+            {
+              "x": "-0.25px",
+              "y": "-0.5px",
+              "blur": "{dimension.0}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.white.translucent.50}",
+              "type": "innerShadow"
+            },
+            {
+              "x": "{dimension.0}",
+              "y": "{dimension.100}",
+              "blur": "{dimension.150}",
+              "spread": "{dimension.0}",
+              "color": "{brand.color.secondary.translucent.10}",
+              "type": "dropShadow"
+            },
+            {
+              "x": "{dimension.0}",
+              "y": "-0.25px",
+              "blur": "{dimension.150}",
+              "spread": "{dimension.0}",
+              "color": "{brand.color.secondary.translucent.5}",
+              "type": "dropShadow"
+            }
+          ]
+        },
+        "l3": {
+          "$type": "boxShadow",
+          "$value": [
+            {
+              "x": "0.25px",
+              "y": "0.5px",
+              "blur": "{dimension.0}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.white.translucent.75}",
+              "type": "innerShadow"
+            },
+            {
+              "x": "-0.25px",
+              "y": "-0.5px",
+              "blur": "{dimension.0}",
+              "spread": "{dimension.0}",
+              "color": "{color.base.white.translucent.50}",
+              "type": "innerShadow"
+            },
+            {
+              "x": "{dimension.0}",
+              "y": "{dimension.200}",
+              "blur": "{dimension.300}",
+              "spread": "{dimension.0}",
+              "color": "{brand.color.secondary.translucent.10}",
+              "type": "dropShadow"
+            },
+            {
+              "x": "{dimension.0}",
+              "y": "-0.25px",
+              "blur": "{dimension.200}",
+              "spread": "{dimension.0}",
+              "color": "{brand.color.secondary.translucent.5}",
+              "type": "dropShadow"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "surface": {
+    "glass": {
+      "neutral": {
+        "l1": {
+          "$type": "composition",
+          "$value": {
+            "fill": "{color.base.white.translucent.15}",
+            "backgroundBlur": "{blur.element}",
+            "boxShadow": "{glass.neutral.l1}"
+          }
+        },
+        "l2": {
+          "$type": "composition",
+          "$value": {
+            "fill": "{color.base.white.translucent.25}",
+            "backgroundBlur": "{blur.panel}",
+            "boxShadow": "{glass.neutral.l2}"
+          }
+        },
+        "l3": {
+          "$type": "composition",
+          "$value": {
+            "fill": "{color.base.white.translucent.50}",
+            "backgroundBlur": "{blur.overlay}",
+            "boxShadow": "{glass.neutral.l3}"
+          }
+        }
+      },
+      "brand": {
+        "primary": {
+          "l1": {
+            "$type": "composition",
+            "$value": {
+              "fill": "{color.base.white.translucent.15}",
+              "backgroundBlur": "{blur.element}",
+              "boxShadow": "{glass.brand.primary.l1}"
+            }
+          },
+          "l2": {
+            "$type": "composition",
+            "$value": {
+              "fill": "{color.base.white.translucent.25}",
+              "backgroundBlur": "{blur.panel}",
+              "boxShadow": "{glass.brand.primary.l2}"
+            }
+          },
+          "l3": {
+            "$type": "composition",
+            "$value": {
+              "fill": "{color.base.white.translucent.50}",
+              "backgroundBlur": "{blur.overlay}",
+              "boxShadow": "{glass.brand.primary.l3}"
+            }
+          }
+        },
+        "secondary": {
+          "l1": {
+            "$type": "composition",
+            "$value": {
+              "fill": "{color.base.white.translucent.15}",
+              "backgroundBlur": "{blur.element}",
+              "boxShadow": "{glass.brand.secondary.l1}"
+            }
+          },
+          "l2": {
+            "$type": "composition",
+            "$value": {
+              "fill": "{color.base.white.translucent.25}",
+              "backgroundBlur": "{blur.panel}",
+              "boxShadow": "{glass.brand.secondary.l2}"
+            }
+          },
+          "l3": {
+            "$type": "composition",
+            "$value": {
+              "fill": "{color.base.white.translucent.50}",
+              "backgroundBlur": "{blur.overlay}",
+              "boxShadow": "{glass.brand.secondary.l3}"
+            }
+          }
+        }
+      }
+    }
+  },
+  "inset": {
+    "glass": {
+      "$type": "boxShadow",
+      "$value": [
+        {
+          "x": "0.25px",
+          "y": "0.5px",
+          "blur": "{dimension.0}",
+          "spread": "{dimension.0}",
+          "color": "{color.base.white.translucent.75}",
+          "type": "innerShadow"
+        },
+        {
+          "x": "-0.25px",
+          "y": "-0.5px",
+          "blur": "{dimension.0}",
+          "spread": "{dimension.0}",
+          "color": "{color.base.white.translucent.50}",
+          "type": "innerShadow"
+        }
+      ]
+    }
+  }
+}

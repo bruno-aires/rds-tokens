@@ -1,0 +1,18 @@
+{
+  "sizing": {
+    "breakpoint": {
+      "minWidth": {
+        "$type": "sizing",
+        "$value": "768px"
+      }
+    }
+  },
+  "font": {
+    "fontSize": {
+      "base": {
+        "$type": "fontSizes",
+        "$value": "16px"
+      }
+    }
+  }
+}
